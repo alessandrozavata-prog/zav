@@ -1,0 +1,21 @@
+
+{
+  "name": "plano-aula-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-quill": "^2.0.0",
+    "html2pdf.js": "^0.10.1",
+    "openai": "^4.0.0",
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.4.21"
+  }
+}
